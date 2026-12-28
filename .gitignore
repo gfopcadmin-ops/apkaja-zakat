@@ -1,0 +1,16 @@
+# build output
+build/
+dist/
+*.apk
+*.apk.sha256
+*.idsig
+# signing material — never commit
+*.jks
+*.keystore
+storepass.txt
+keypass.txt
+# local/IDE
+.idea/
+*.iml
+local.properties
+.gradle/
